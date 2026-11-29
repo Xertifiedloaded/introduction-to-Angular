@@ -1,7 +1,311 @@
-<section class="text-red-400">
-    <h1>Welcome to my Angular application</h1>
-    <p>Your home page is working correctly.</p>
-    <app-greeting [message]="message()"></app-greeting>
-    <input type="text" placeholder="Type something..." (keyup)="keyUpHandler()" />
-    <app-counter />
-</section>
+<main>
+
+  <!-- HERO SECTION -->
+  <section class="hero" id="home">
+    <div class="hero-container">
+
+      <!-- LEFT CONTENT -->
+      <div class="hero-content">
+
+        <div class="hero-badge">
+          <span class="badge-icon">⚡</span>
+          Build better with Angular
+        </div>
+
+        <h1>
+          Welcome to my
+          <span class="highlight">Angular</span>
+          application.
+        </h1>
+
+        <p class="hero-description">
+          Create amazing web experiences with Angular.
+          Fast, reactive, scalable, and built for the future
+          of modern web development.
+        </p>
+
+        <div class="hero-buttons">
+          <a href="#features" class="btn-primary">
+            Get Started
+            <span>→</span>
+          </a>
+
+          <a href="#about" class="btn-secondary">
+            Learn More
+          </a>
+        </div>
+
+        <div class="hero-stats">
+          <div class="stat">
+            <span class="stat-icon">✓</span>
+            <span>Modern development</span>
+          </div>
+
+          <div class="stat">
+            <span class="stat-icon">✓</span>
+            <span>Responsive design</span>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- RIGHT VISUAL -->
+      <div class="hero-visual">
+
+        <div class="pink-glow"></div>
+
+        <div class="floating-square square-one"></div>
+        <div class="floating-square square-two"></div>
+        <div class="floating-square square-three"></div>
+
+        <!-- CODE WINDOW -->
+        <div class="code-window">
+
+          <!-- Window Header -->
+          <div class="window-header">
+
+            <div class="window-dots">
+              <span class="dot red"></span>
+              <span class="dot yellow"></span>
+              <span class="dot green"></span>
+            </div>
+
+            <span class="window-title">home.ts</span>
+
+          </div>
+
+          <!-- Code Preview -->
+          <div class="code-body">
+
+            <div class="code-line">
+              <span class="line-number">01</span>
+              <span>
+                <span class="purple">import</span>
+                <span class="white"> &#123; Component &#125;</span>
+              </span>
+            </div>
+
+            <div class="code-line">
+              <span class="line-number">02</span>
+              <span class="blue">from '@angular/core';</span>
+            </div>
+
+            <div class="code-line blank">
+              <span class="line-number">03</span>
+            </div>
+
+            <div class="code-line">
+              <span class="line-number">04</span>
+              <span class="yellow">@Component(&#123;</span>
+            </div>
+
+            <div class="code-line">
+              <span class="line-number">05</span>
+              <span class="green indent">selector: 'app-home',</span>
+            </div>
+
+            <div class="code-line">
+              <span class="line-number">06</span>
+              <span class="green indent">standalone: true,</span>
+            </div>
+
+            <div class="code-line">
+              <span class="line-number">07</span>
+              <span class="green indent">templateUrl: './home.html',</span>
+            </div>
+
+            <div class="code-line">
+              <span class="line-number">08</span>
+              <span class="green indent">styleUrl: './home.css'</span>
+            </div>
+
+            <div class="code-line">
+              <span class="line-number">09</span>
+              <span class="yellow">&#125;)</span>
+            </div>
+
+            <div class="code-line blank">
+              <span class="line-number">10</span>
+            </div>
+
+            <div class="code-line">
+              <span class="line-number">11</span>
+              <span class="pink">export class Home &#123;</span>
+            </div>
+
+            <div class="code-line">
+              <span class="line-number">12</span>
+              <span class="white indent">title = 'Angular App';</span>
+            </div>
+
+            <div class="code-line">
+              <span class="line-number">13</span>
+              <span class="pink">&#125;</span>
+            </div>
+
+          </div>
+
+          <!-- ANGULAR LOGO -->
+          <div class="angular-emblem">
+            <svg
+              viewBox="0 0 100 110"
+              role="img"
+              aria-label="Angular logo"
+            >
+              <polygon
+                points="50,0 96,17 88,82 50,110 12,82 4,17"
+                fill="#dd0031"
+              />
+
+              <polygon
+                points="50,9 85,23 78,75 50,97 22,75 15,23"
+                fill="#c3002f"
+              />
+
+              <path
+                d="M50 22 L25 76 L37 76 L42 63 L58 63 L63 76 L75 76 Z M50 39 L56 54 L44 54 Z"
+                fill="#fff"
+              />
+            </svg>
+          </div>
+
+        </div>
+
+        <!-- FLOATING CARD -->
+        <div class="floating-card">
+
+          <div class="floating-icon">⚡</div>
+
+          <div>
+            <h4>Fast & Reactive</h4>
+            <p>Powered by Angular</p>
+          </div>
+
+        </div>
+
+      </div>
+
+    </div>
+
+    <div class="hero-wave"></div>
+  </section>
+
+
+  <!-- FEATURES SECTION -->
+  <section class="features-section" id="features">
+
+    <div class="section-heading">
+
+      <span class="section-label">WHY ANGULAR?</span>
+
+      <h2>Everything you need to build</h2>
+
+      <p>
+        Powerful tools and modern features to help you build
+        high-quality web applications.
+      </p>
+
+    </div>
+
+    <div class="features-grid">
+
+      <!-- FEATURE 1 -->
+      <article class="feature-card">
+
+        <div class="feature-icon icon-red">
+          01
+        </div>
+
+        <h3>Component Based</h3>
+
+        <p>
+          Create reusable UI components and maintain a clean,
+          organized application structure.
+        </p>
+
+      </article>
+
+      <!-- FEATURE 2 -->
+      <article class="feature-card">
+
+        <div class="feature-icon icon-purple">
+          02
+        </div>
+
+        <h3>Reactive</h3>
+
+        <p>
+          Build responsive interfaces using signals, events,
+          and modern reactive state management.
+        </p>
+
+      </article>
+
+      <!-- FEATURE 3 -->
+      <article class="feature-card">
+
+        <div class="feature-icon icon-orange">
+          03
+        </div>
+
+        <h3>Built for Scale</h3>
+
+        <p>
+          Develop maintainable applications with routing,
+          dependency injection, and powerful tooling.
+        </p>
+
+      </article>
+
+    </div>
+
+  </section>
+
+
+  <!-- ABOUT SECTION -->
+  <section class="about-section" id="about">
+
+    <div class="about-container">
+
+      <!-- LEFT -->
+      <div class="about-content">
+
+        <span class="section-label">
+          ABOUT THIS PROJECT
+        </span>
+
+        <h2>
+          Learning Angular.
+          <span>Building the future.</span>
+        </h2>
+
+        <p>
+          This application is a starting point for exploring Angular's
+          component architecture, responsive layouts, routing,
+          and modern frontend development.
+        </p>
+
+        <a href="#contact" class="btn-primary">
+          Explore the project →
+        </a>
+
+      </div>
+
+      <!-- RIGHT -->
+      <div class="about-visual">
+
+        <div class="about-circle">
+          <div class="about-letter">A</div>
+        </div>
+
+        <span class="about-tag">
+          Angular development
+        </span>
+
+      </div>
+
+    </div>
+
+  </section>
+
+</main>

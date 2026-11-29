@@ -1,13 +1,13 @@
 import { TestBed } from '@angular/core/testing';
 
-import { Todo } from './todo';
+import { Auth } from './auth';
 
-describe('Todo', () => {
-  let service: Todo;
+describe('Auth', () => {
+  let service: Auth;
 
   beforeEach(() => {
     TestBed.configureTestingModule({});
-    service = TestBed.inject(Todo);
+    service = TestBed.inject(Auth);
   });
 
   it('should be created', () => {
